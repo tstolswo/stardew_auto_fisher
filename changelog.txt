@@ -1,0 +1,12 @@
+Stardew Auto Fisher — Changelog
+
+=========================================
+Version 1.0.0 (2026-05-24)
+=========================================
+- Initial release of Stardew Auto Fisher, combining the best parts of simple auto-fishing bots and Stardew Fishing minigame auto-players.
+- Author: @im_spot (Spot)
+- Features:
+  * Strict client-only operation: clientSideOnly=true in mods.toml and ignore-server version flags. Connected clients can play on any standard vanilla or modded server.
+  * Decoupled tick event hooks: detects active Stardew Fishing screens and stops physical inputs to avoid minigame clobbering.
+  * Hotbar Slot scanning: dynamically scans hotbar slots 0 to 8 for a Fishing Rod, allowing you to keep the rod in any slot!
+  * Vanilla bite fallback: automatically reels in and recasts if vanilla fishing mechanics take over.Snappy, responsive drag-and-drop HUD notice showing bot status on screen (V toggle, configurable location).
