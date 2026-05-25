@@ -1,6 +1,14 @@
 Stardew Auto Fisher — Changelog
 
 =========================================
+Version 1.1.0 (2026-05-25)
+=========================================
+- Added translation assets (`en_us.json`) to give keybindings and categories friendly names in the game options menu.
+- Re-labeled "key.stardewautofisher.toggle" as "Toggle Auto Fishing".
+- Re-labeled "key.stardewautofisher.editHudPosition" as "Edit HUD Position".
+- Re-labeled "key.categories.stardewautofisher" as "Stardew Auto Fisher".
+
+=========================================
 Version 1.0.0 (2026-05-24)
 =========================================
 - Initial release of Stardew Auto Fisher, combining the best parts of simple auto-fishing bots and Stardew Fishing minigame auto-players.
